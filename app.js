@@ -1,0 +1,18 @@
+const countryList = {
+  USD: "US",
+  AED: "AE",
+  AUD: "AU",
+  BRL: "BR",
+  CAD: "CA",
+  CNY: "CN",
+  EUR: "EU",
+  GBP: "GB",
+  INR: "IN",
+  JPY: "JP",
+  RUB: "RU",
+  SAR: "SA",
+  ZAR: "ZA",
+  TRY: "TR",
+  CHF: "CH",
+  INR: "IN",
+};
